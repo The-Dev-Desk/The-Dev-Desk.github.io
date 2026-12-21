@@ -14,7 +14,7 @@ open-source projects from The Dev Desk.
 [Explore Identity](https://docs.thedevdesk.com/identity/){ .md-button .md-button--primary }
 [Explore Billing](https://docs.thedevdesk.com/billing-service/){ .md-button }
 [Explore Shared Platform](https://docs.thedevdesk.com/platform/){ .md-button }
-[View on GitHub](https://github.com/The-Dev-Desk/The-Dev-Desk.github.io){ .md-button }
+[View on GitHub](https://github.com/The-Dev-Desk/The-Dev-Desk.github.io/tree/main){ .md-button }
 
 </div>
 

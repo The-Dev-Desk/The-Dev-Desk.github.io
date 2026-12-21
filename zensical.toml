@@ -1,0 +1,66 @@
+[project]
+site_name = "The Dev Desk"
+site_description = "Open-source developer resources from The Dev Desk"
+site_url = "https://docs.thedevdesk.com/"
+repo_url = "https://github.com/The-Dev-Desk/The-Dev-Desk.github.io/"
+repo_name = "The-Dev-Desk/The-Dev-Desk.github.io"
+edit_uri = "edit/main/docs/"
+extra_css = ["assets/portal.css"]
+nav = [
+  { "Docs home" = "index.md" },
+  { "Identity Platform" = "https://docs.thedevdesk.com/identity/" },
+  { "Billing Service" = "https://docs.thedevdesk.com/billing-service/" },
+  { "Shared Platform" = "https://docs.thedevdesk.com/platform/" },
+]
+
+[project.theme]
+variant = "classic"
+logo = "assets/mark.svg"
+favicon = "assets/mark.svg"
+font = false
+features = [
+  "navigation.tabs",
+  "navigation.indexes",
+  "navigation.top",
+  "search.highlight",
+  "search.suggest",
+  "content.code.copy",
+]
+
+[[project.theme.palette]]
+scheme = "default"
+primary = "indigo"
+accent = "indigo"
+toggle.icon = "material/weather-night"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+scheme = "slate"
+primary = "indigo"
+accent = "light blue"
+toggle.icon = "material/weather-sunny"
+toggle.name = "Switch to light mode"
+
+[project.plugins.search]
+
+[project.plugins.redirects.redirect_maps]
+"api.md" = "https://docs.thedevdesk.com/identity/api/"
+"auth0.md" = "https://docs.thedevdesk.com/identity/auth0/"
+"billing.md" = "https://docs.thedevdesk.com/billing-service/"
+"contributing.md" = "https://docs.thedevdesk.com/identity/contributing/"
+"invitations.md" = "https://docs.thedevdesk.com/identity/invitations/"
+"local-development.md" = "https://docs.thedevdesk.com/platform/identity/local-development/"
+"operations.md" = "https://docs.thedevdesk.com/platform/identity/operations/"
+"production-readiness.md" = "https://docs.thedevdesk.com/identity/production-readiness/"
+
+[project.markdown_extensions]
+admonition = {}
+attr_list = {}
+md_in_html = {}
+"pymdownx.details" = {}
+"pymdownx.highlight" = {}
+"pymdownx.superfences" = {}
+
+[project.validation]
+invalid_links = true
+invalid_link_anchors = true
